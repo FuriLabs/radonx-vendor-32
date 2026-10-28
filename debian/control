@@ -1,0 +1,17 @@
+Source: radonx-vendor-32
+Maintainer: Bardia Moshiri <fakeshell@bardia.tech>
+Section: misc
+Priority: optional
+Build-Depends: debhelper-compat (= 13),
+               curl,
+               tar,
+Standards-Version: 4.7.2
+Vcs-Browser: https://github.com/furilabs/radonx-vendor-32
+Vcs-Git: https://github.com/furilabs/radonx-vendor-32.git
+
+Package: radonx-vendor-32
+Architecture: arm64
+Depends: ${misc:Depends}
+Provides: radonx-vendor-image
+Description: Vendor Image
+ This package provides a working vendor image for Radonx
